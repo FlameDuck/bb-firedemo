@@ -1,0 +1,31 @@
+**** The BlitzBasic FireDemo ****
+
+INTRODUCTION:
+
+This small demo was put together by
+Binary Therapy for the BlitzBasic Techdemo
+competition. It is written entirely in
+BlitzBasic during the course of a few days.
+
+COPYRIGHT:
+
+The works contained in this archive are the
+property of Binary Therapy, and are protected
+by the Copyright Laws of Denamrk, and other
+WIPO treaty countries. All Rights Reserved.
+
+CREDITS:
+
+Programming and Graphics by Mikkel Løkke (www.blitzbasic.dk)
+Bitchin' Musical Score by Richard J Pigott (www.sorsegods.co.uk)
+Support and Windows testing by Kenny Plougheld
+
+AKNOWLEDGEMENTS:
+
+The developement team would like to thank
+Mark Sibly for BlitzBasic, and the nice
+people on the #BlitzBasic and #BlitzCoder
+IRC channels (on irc.blitzed.org drop in
+some time) who where good enough to help
+speed benchmarking, suggestions and
+encouragement. Thanks guys.
